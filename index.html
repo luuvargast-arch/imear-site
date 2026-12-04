@@ -160,6 +160,7 @@ html:has(.player[open]){overflow:hidden}
 .js [data-surge]{opacity:0;transform:translateY(26px);transition:opacity .7s var(--suave),transform .9s var(--suave)}
 .js [data-surge].surgiu{opacity:1;transform:none}
 
+@media (max-width:559px){.aba{padding:0 14px;font-size:.875rem}.abas{gap:6px}}
 @media (min-width:560px){.acoes{flex-direction:row;justify-content:center;max-width:none}.procura__botoes{flex-direction:row;justify-content:center}.procura__botoes .botao{width:auto}}
 @media (min-width:900px){
   .topo nav{display:flex}
@@ -348,7 +349,10 @@ function stopPrevias(){setTimeout(atualizar,50)}
 const abas=[...document.querySelectorAll('.aba')];
 function abrir(aba,foco){
   abas.forEach(a=>{const on=a===aba;a.setAttribute('aria-selected',on);a.tabIndex=on?0:-1;document.getElementById(a.getAttribute('aria-controls')).hidden=!on});
-  stopPrevias();if(foco)aba.focus();
+  stopPrevias();if(foco)aba.focus({preventScroll:true});
+  const barra=aba.parentElement,i=abas.indexOf(aba),alvo=abas[Math.min(i+1,abas.length-1)];
+  const dir=alvo.offsetLeft+alvo.offsetWidth-barra.clientWidth+24,esq=aba.offsetLeft-24;
+  barra.scrollTo({left:i===0?0:Math.max(Math.min(dir,esq),0),behavior:'smooth'});
 }
 abas.forEach((a,i)=>{a.addEventListener('click',()=>abrir(a));a.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();abrir(abas[(i+d+abas.length)%abas.length],true)}})});
 
