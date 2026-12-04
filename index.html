@@ -5,295 +5,300 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>IMEAR Studio | Vídeo e motion para marcas</title>
 <meta name="description" content="Estúdio criativo de vídeo e motion para pequenos negócios.">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#640D14">
 <meta property="og:type" content="website">
 <meta property="og:title" content="IMEAR Studio | Vídeo e motion para marcas">
 <meta property="og:description" content="Estúdio criativo de vídeo e motion para pequenos negócios.">
-<meta property="og:image" content="videos/airbnb.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23AD2831' d='M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;0,6..96,800;1,6..96,500;1,6..96,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,400;1,6..96,500;1,6..96,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --cherry:#640D14;--red:#AD2831;--pink:#FD9BB7;--gold:#D8973C;--beige:#F3E6BD;
-  --branco:#fff;--papel:#FBF6EC;--cinza:#7A4A4E;--linha:#EFE3D0;
-  --margem:clamp(20px,5vw,72px);--suave:cubic-bezier(.16,1,.3,1);
+  --cherry:#640D14;--cherry-d:#3F070D;--red:#AD2831;--pink:#FD9BB7;--gold:#D8973C;--beige:#F3E6BD;--cream:#FBF5E6;
+  --pad:clamp(20px,6vw,96px);--hh:76px;--suave:cubic-bezier(.2,.8,.2,1);
   --serif:"Bodoni Moda",Georgia,serif;--sans:"DM Sans",system-ui,sans-serif;
 }
 *,::before,::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
-body{background:var(--branco);color:var(--cherry);font:400 1.0625rem/1.55 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{font:400 18px/1.6 var(--sans);background:#fff;color:var(--cherry);-webkit-font-smoothing:antialiased;overflow-x:clip}
 img,video,canvas,svg{display:block;max-width:100%}
 ul,ol{list-style:none}
-a{color:inherit}
-section[id]{scroll-margin-top:68px}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-h1,h2,.painel__titulo,.marca{font-family:var(--serif);font-weight:700;letter-spacing:-.03em;text-wrap:balance;font-optical-sizing:none;font-variation-settings:"opsz" 18}
-h2{font-size:clamp(2rem,6.4vw,3.8rem);line-height:1.02}
-h3{font-size:1.125rem;font-weight:700;line-height:1.25}
-em{font-style:italic;color:var(--red)}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+h1,h2,h3,.logo,.num{font-family:var(--serif);font-weight:700;line-height:1.02;font-optical-sizing:none;font-variation-settings:"opsz" 18}
+h1{font-size:clamp(54px,10vw,150px);letter-spacing:-.045em}
+h2{font-size:clamp(44px,6.6vw,100px);letter-spacing:-.035em}
+em{font-style:italic;font-weight:500}
+section[id]{scroll-margin-top:var(--hh)}
+.star{width:1em;height:1em;fill:currentColor}
 
 /* botões */
-.botao{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;background:var(--cherry);color:#fff;border:1.5px solid var(--cherry);font-weight:700;text-decoration:none;white-space:nowrap;transition:transform .35s var(--suave),box-shadow .35s var(--suave),background .3s;-webkit-tap-highlight-color:transparent}
-.botao:active{transform:scale(.97)}
-@media (hover:hover){.botao:hover{transform:translateY(-2px);background:var(--red);border-color:var(--red);box-shadow:0 12px 28px -12px rgba(100,13,20,.6)}}
-.botao--p{min-height:44px;padding:0 18px;font-size:.9375rem}
-.botao--linha{background:transparent;color:var(--cherry)}
-@media (hover:hover){.botao--linha:hover{background:var(--cherry);border-color:var(--cherry);color:#fff}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:99px;padding:16px 30px;background:var(--cherry);color:#fff;font-weight:700;line-height:1.2;white-space:nowrap;transition:transform .25s,background .25s,color .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);background:var(--red);box-shadow:0 14px 30px -14px rgba(100,13,20,.7)}
+.btn--clara{background:transparent;color:var(--cherry);box-shadow:inset 0 0 0 1.5px currentColor}
+.btn--clara:hover{background:var(--cherry);color:#fff}
 .icone{width:1.2em;height:1.2em;fill:currentColor;flex:0 0 auto}
 
 /* topo */
-.topo{position:sticky;top:0;z-index:20;height:68px;padding:0 var(--margem);display:flex;align-items:center;justify-content:space-between;gap:16px;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--linha)}
-.marca{display:flex;align-items:center;gap:8px;font-size:1.75rem;text-decoration:none;letter-spacing:-.02em;perspective:300px}
-.marca__estrela{width:22px;height:22px;color:var(--red);animation:girar-logo 5s var(--suave) infinite;transform-style:preserve-3d}
-.marca__estrela svg{width:100%;height:100%;fill:currentColor;filter:drop-shadow(0 2px 3px rgba(100,13,20,.25))}
-@keyframes girar-logo{0%{transform:rotateY(0) rotate(0)}45%{transform:rotateY(360deg) rotate(0)}55%{transform:rotateY(360deg) rotate(0) scale(1.12)}100%{transform:rotateY(360deg) rotate(90deg)}}
-.topo nav{display:none;gap:32px}
-.topo nav a{padding:8px 0;font-size:.9375rem;font-weight:500;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 2px no-repeat;transition:background-size .4s var(--suave)}
-.topo nav a:hover{background-size:100% 2px}
+header.topo{position:sticky;top:0;z-index:30;height:var(--hh);display:flex;align-items:center;justify-content:space-between;gap:18px;padding:0 var(--pad);transition:background .3s,box-shadow .3s}
+header.topo.solid{background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 24px rgba(100,13,20,.08)}
+.logo{display:flex;align-items:center;gap:6px;font-size:30px;letter-spacing:-.02em}
+.logo .star{color:var(--red);font-size:19px;animation:brilho 6s ease-in-out infinite}
+@keyframes brilho{0%,70%,100%{transform:rotate(0) scale(1)}80%{transform:rotate(90deg) scale(1.3)}90%{transform:rotate(180deg) scale(1)}}
+header nav{display:flex;align-items:center;gap:30px;font-size:15px;font-weight:500}
+header nav a:not(.btn){position:relative}
+header nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1.5px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--suave)}
+header nav a:not(.btn):hover::after{transform:scaleX(1)}
+header nav .btn{padding:11px 22px;font-size:15px}
 
-/* abertura */
-.abertura{min-height:calc(100svh - 68px);padding:8px var(--margem) 40px;display:flex;flex-direction:column;justify-content:center;position:relative;isolation:isolate;overflow:clip}
-.abertura::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(46vmax 46vmax at 0% 30%,rgba(253,155,183,.38),rgba(253,155,183,0) 70%),radial-gradient(40vmax 40vmax at 100% 80%,rgba(216,151,60,.28),rgba(216,151,60,0) 70%)}
-.palco{position:relative;height:clamp(260px,42svh,420px);display:grid;place-items:center}
-#estrela{width:min(100%,clamp(260px,42svh,420px));aspect-ratio:1;cursor:grab;touch-action:none;user-select:none;-webkit-tap-highlight-color:transparent}
-#estrela:active{cursor:grabbing}
-#estrela:focus:not(:focus-visible){outline:0}
-.palco__dica{position:absolute;left:0;right:0;bottom:-6px;text-align:center;font-size:.8125rem;color:var(--cinza);opacity:0;transition:opacity .6s 1.6s;pointer-events:none}
-.pronto .palco__dica{opacity:1}
-.tocado .palco__dica{opacity:0;transition-delay:0s}
-.abertura__texto{text-align:center}
-.abertura h1{margin-top:22px;font-size:clamp(2.6rem,11vw,6.4rem);line-height:.96}
-.abertura h1 span{display:block}
-.js .abertura h1 span{animation:surgir-titulo 1.3s var(--suave) both}
-.js .abertura h1 span+span{animation-delay:.12s}
-@keyframes surgir-titulo{0%{opacity:0;letter-spacing:.06em;transform:translateY(.3em);filter:blur(6px)}}
-.abertura p{max-width:32ch;margin:18px auto 28px;font-size:1.1875rem;color:var(--cinza)}
-.acoes{display:flex;flex-direction:column;gap:12px;max-width:360px;margin:0 auto}
+/* hero */
+.hero{margin-top:calc(-1*var(--hh));min-height:100svh;padding:calc(var(--hh) + 10px) var(--pad) 90px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;isolation:isolate;overflow:clip;
+  background:radial-gradient(46vmax 46vmax at 0% 28%,rgba(253,155,183,.62),rgba(253,155,183,0) 70%),radial-gradient(55% 36% at 100% 62%,rgba(216,151,60,.4),rgba(216,151,60,0)),#fff}
+.selo-topo{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--red);margin-bottom:6px}
+.selo-topo .star{font-size:11px;color:var(--gold)}
+#spin{width:clamp(250px,40vh,400px);aspect-ratio:1;cursor:grab;touch-action:none;user-select:none;-webkit-tap-highlight-color:transparent}
+#spin:active{cursor:grabbing}
+#spin:focus:not(:focus-visible){outline:0}
+.dica{font-size:13px;color:var(--red);font-style:italic;font-family:var(--serif);margin:-6px 0 14px;opacity:.8;transition:opacity .4s}
+.tocado .dica{opacity:0}
+.hero h1 span{display:block}
+.hero h1 em{color:var(--red)}
+.js .hero h1 span{animation:subir 1.2s var(--suave) both}
+.js .hero h1 span+span{animation-delay:.14s}
+@keyframes subir{from{opacity:0;transform:translateY(.35em)}}
+.hero p.sub{font-size:21px;max-width:40ch;margin:22px 0 32px}
+.hero .acoes{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.rolar{position:absolute;bottom:24px;left:50%;translate:-50%;font-size:12px;letter-spacing:.2em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px;opacity:.7}
+.rolar i{width:1.5px;height:34px;background:linear-gradient(var(--cherry),transparent);animation:descer 2s ease-in-out infinite;transform-origin:top}
+@keyframes descer{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+/* faixa */
+.faixa{background:var(--cherry);color:var(--beige);overflow:hidden;white-space:nowrap;padding:20px 0;border-block:1px solid rgba(243,230,189,.15)}
+.faixa div{display:inline-flex;align-items:center;animation:correr 30s linear infinite;font:italic 500 clamp(22px,3vw,34px) var(--serif)}
+.faixa span{display:inline-flex;align-items:center;gap:34px;padding-right:34px}
+.faixa .star{font-size:.6em;color:var(--pink);font-style:normal}
+@keyframes correr{to{transform:translateX(-50%)}}
 
 /* portfólio */
-.portfolio{background:var(--papel);padding:clamp(64px,11vw,130px) var(--margem) clamp(56px,9vw,110px)}
-.portfolio__cabeca{text-align:center;margin-bottom:24px}
-.portfolio__cabeca p{margin-top:10px;color:var(--cinza)}
-.abas{position:sticky;top:68px;z-index:10;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--margem)*-1) 40px;padding:12px var(--margem);background:var(--papel);border-bottom:1px solid var(--linha)}
+.portfolio{background:var(--cherry);color:var(--beige);padding:clamp(70px,10vw,130px) var(--pad) clamp(60px,8vw,110px)}
+.port__cabeca{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:34px}
+.port__cabeca h2{color:#fff}
+.port__cabeca h2 sup{font:italic 500 .32em var(--serif);color:var(--pink);vertical-align:top;margin-left:6px;letter-spacing:0}
+.port__cabeca p{max-width:34ch;font-size:17px;opacity:.8}
+.abas{position:sticky;top:var(--hh);z-index:10;display:flex;gap:34px;overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--pad)*-1) 44px;padding:0 var(--pad);background:var(--cherry);border-bottom:1px solid rgba(243,230,189,.2)}
 .abas::-webkit-scrollbar{display:none}
-.aba{flex:0 0 auto;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid var(--linha);background:var(--branco);color:var(--cherry);font:600 .9375rem/1 var(--sans);cursor:pointer;transition:background-color .3s,color .3s,border-color .3s;-webkit-tap-highlight-color:transparent}
-.aba:first-child{margin-left:auto}.aba:last-child{margin-right:auto}
-.aba[aria-selected=true]{background:var(--cherry);border-color:var(--cherry);color:#fff}
+.aba{flex:0 0 auto;position:relative;display:flex;align-items:baseline;gap:10px;padding:20px 0 18px;border:0;background:none;color:var(--beige);opacity:.55;font:500 17px var(--sans);cursor:pointer;transition:opacity .3s;-webkit-tap-highlight-color:transparent}
+.aba b{font:italic 500 15px var(--serif);color:var(--pink)}
+.aba::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;border-radius:3px 3px 0 0;background:var(--pink);transform:scaleX(0);transition:transform .45s var(--suave)}
+.aba:hover{opacity:.85}
+.aba[aria-selected=true]{opacity:1}
+.aba[aria-selected=true]::after{transform:scaleX(1)}
 .painel[hidden]{display:none}
-.js .painel{animation:entrar-painel .6s var(--suave)}
-@keyframes entrar-painel{0%{opacity:0;transform:translateY(18px)}}
-.painel__cabeca{max-width:880px;margin:0 auto 32px;text-align:center}
-.painel__titulo{font-size:clamp(1.6rem,5vw,2.6rem);line-height:1.06}
-.painel__cabeca p{max-width:52ch;margin:16px auto 0;color:var(--cinza)}
-.rolo{display:grid;grid-auto-flow:column;grid-auto-columns:min(78vw,340px);gap:16px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(var(--margem)*-1);padding:4px var(--margem) 12px;scroll-padding-inline:var(--margem)}
-.rolo::-webkit-scrollbar{display:none}
-.cartao{scroll-snap-align:start}
-.cartao__tela{position:relative;display:block;width:100%;aspect-ratio:9/16;border:0;border-radius:22px;overflow:hidden;background:#2A0508;cursor:pointer;box-shadow:0 22px 40px -26px rgba(100,13,20,.7);transition:transform .5s var(--suave);-webkit-tap-highlight-color:transparent}
-.cartao__tela img,.cartao__tela video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
-.cartao__tela:active{transform:scale(.98)}
-@media (hover:hover){.cartao__tela:hover{transform:translateY(-8px)}}
-.cartao__play{position:absolute;left:14px;bottom:14px;width:52px;height:52px;border-radius:50%;background:#fff;box-shadow:0 4px 16px rgba(0,0,0,.35);transition:transform .25s var(--suave)}
+.js .painel{animation:entrar .6s var(--suave)}
+@keyframes entrar{from{opacity:0;transform:translateY(20px)}}
+.painel__intro{display:grid;gap:10px;max-width:760px;margin-bottom:36px}
+.painel__intro h3{font:italic 500 clamp(28px,3.6vw,46px)/1.1 var(--serif);color:var(--pink);letter-spacing:-.02em}
+.painel__intro p{opacity:.8;max-width:56ch}
+.grade{display:grid;gap:clamp(22px,3vw,40px)}
+.grade--h{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grade--h .cartao:first-child{grid-column:1/-1}
+.grade--v{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cartao__tela{position:relative;display:block;width:100%;border:0;padding:0;border-radius:30px;overflow:hidden;background:var(--cherry-d);cursor:pointer;box-shadow:0 0 0 1px rgba(243,230,189,.18),0 40px 70px -40px rgba(0,0,0,.7);transition:transform .5s var(--suave);-webkit-tap-highlight-color:transparent}
+.grade--h .cartao__tela{aspect-ratio:16/9}
+.grade--v .cartao__tela{aspect-ratio:9/16}
+.cartao__tela video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+@media (hover:hover){.cartao__tela:hover{transform:scale(1.015)}}
+.cartao__play{position:absolute;right:16px;top:16px;width:50px;height:50px;border-radius:50%;background:rgba(243,230,189,.94);backdrop-filter:blur(6px);box-shadow:0 6px 20px rgba(0,0,0,.3);transition:transform .25s}
 .cartao__tela:hover .cartao__play{transform:scale(1.08)}
-.cartao__play::after{content:"";position:absolute;top:17px;left:21px;border-style:solid;border-width:9px 0 9px 14px;border-color:transparent transparent transparent var(--cherry)}
-.tocando .cartao__play::before,.tocando .cartao__play::after{content:"";position:absolute;top:17px;width:5px;height:18px;border:0;border-radius:2px;background:var(--cherry)}
-.tocando .cartao__play::before{left:18px}.tocando .cartao__play::after{left:29px}
-.cartao__tempo{position:absolute;right:14px;bottom:26px;padding:3px 10px;border-radius:99px;background:rgba(42,5,8,.72);color:#fff;font-size:.8125rem;font-variant-numeric:tabular-nums}
-.cartao h3{margin-top:16px;font-family:var(--serif);font-size:1.4rem;letter-spacing:-.01em}
-.cartao p{font-size:.9375rem;color:var(--cinza)}
-.cartao .selo{display:inline-block;margin-top:8px;padding:3px 10px;border-radius:99px;background:rgba(253,155,183,.32);color:var(--red);font-size:.6875rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
-.rolo--largo{grid-auto-flow:row;grid-template-columns:minmax(0,1fr);gap:32px;margin:0;padding:0;overflow:visible}
-.rolo--largo .cartao__tela{aspect-ratio:16/9;border-radius:18px}
-.rolo--largo .cartao__play{width:44px;height:44px}
-.rolo--largo .cartao__play::after{top:13px;left:17px}
-.rolo--largo .tocando .cartao__play::before,.rolo--largo .tocando .cartao__play::after{top:13px}
-.rolo--largo .tocando .cartao__play::before{left:14px}.rolo--largo .tocando .cartao__play::after{left:25px}
-.rolo--largo .cartao__tempo{bottom:18px}
-.aviso-conceito{max-width:62ch;margin:40px auto 0;text-align:center;font-size:.8125rem;color:var(--cinza)}
+.cartao__play::after{content:"";position:absolute;top:16px;left:20px;border-style:solid;border-width:9px 0 9px 14px;border-color:transparent transparent transparent var(--cherry)}
+.tocando .cartao__play::before,.tocando .cartao__play::after{content:"";position:absolute;top:16px;width:5px;height:18px;border:0;border-radius:2px;background:var(--cherry)}
+.tocando .cartao__play::before{left:17px}.tocando .cartao__play::after{left:28px}
+.cartao__tempo{position:absolute;left:16px;top:20px;padding:4px 11px;border-radius:99px;background:rgba(63,7,13,.72);color:var(--beige);font-size:13px;font-variant-numeric:tabular-nums}
+.legenda{display:flex;align-items:baseline;gap:14px;padding:18px 4px 0}
+.legenda .num{font:italic 500 22px var(--serif);color:var(--pink)}
+.legenda h3{font-size:clamp(24px,2.4vw,30px);color:#fff;letter-spacing:-.02em}
+.legenda p{font-size:15px;opacity:.75;margin-top:2px}
+.legenda .tag{display:inline-block;margin-top:10px;padding:4px 12px;border-radius:99px;border:1px solid rgba(253,155,183,.6);color:var(--pink);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.aviso{margin-top:44px;font-size:13px;opacity:.6;max-width:70ch}
 
 /* não encontrou */
-.procura{margin-top:clamp(56px,8vw,96px);padding:clamp(44px,6vw,72px) 24px;border-radius:28px;background:var(--branco);border:1px solid var(--linha);text-align:center}
-.procura__estrela{width:34px;height:34px;margin:0 auto 18px;fill:var(--gold);animation:girar 12s linear infinite}
+.procura{margin-top:clamp(60px,8vw,100px);background:var(--pink);color:var(--cherry);border-radius:40px;padding:clamp(44px,6vw,80px) clamp(24px,5vw,72px);display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center;position:relative;overflow:hidden}
+.procura::after{content:"";position:absolute;right:-60px;bottom:-80px;width:260px;height:260px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23ffffff' fill-opacity='.35' d='M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z'/%3E%3C/svg%3E") center/contain no-repeat;animation:girar 24s linear infinite;pointer-events:none}
 @keyframes girar{to{rotate:360deg}}
-.procura h3{font-family:var(--serif);font-size:clamp(1.6rem,4.6vw,2.4rem);line-height:1.08;letter-spacing:-.02em}
-.procura p{margin:12px auto 28px;max-width:40ch;color:var(--cinza)}
-.procura__botoes{display:flex;flex-direction:column;align-items:center;gap:12px}
-.procura__botoes .botao{width:min(100%,300px)}
+.procura h2{font-size:clamp(36px,4.6vw,64px)}
+.procura h2 em{color:var(--red)}
+.procura p{margin-top:14px;font-size:19px;max-width:34ch}
+.procura__botoes{display:flex;flex-direction:column;gap:12px;position:relative;z-index:1}
+.procura__botoes .btn{width:100%}
 
 /* como pedir */
-.bloco{padding:clamp(64px,11vw,130px) var(--margem)}
-.bloco__cabeca{max-width:880px;margin-bottom:40px}
-.passos{display:grid;counter-reset:passo}
-.passos li{position:relative;padding:0 0 36px 70px;counter-increment:passo}
-.passos li::before{content:counter(passo);position:absolute;left:0;top:-8px;width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:var(--cherry);color:#fff;font:italic 700 1.375rem/1 var(--serif);transform:skew(-10deg)}
-.passos li:not(:last-child)::after{content:"";position:absolute;left:22px;top:46px;bottom:14px;width:2px;background:var(--linha)}
-.passos h3{font-size:1.25rem}
-.passos p{margin-top:6px;max-width:34ch;color:var(--cinza)}
+.como{background:var(--gold);margin:16px;border-radius:44px;padding:clamp(70px,9vw,120px) var(--pad)}
+.como h2{text-align:center}
+.como h2 em{color:#fff}
+.passos{max-width:1000px;margin:56px auto 0;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.passos li{background:#fff;border-radius:30px;padding:34px 32px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start;transition:transform .35s var(--suave)}
+.passos li:hover{transform:translateY(-6px) rotate(-.6deg)}
+.passos .num{font:italic 500 76px/0.85 var(--serif);color:var(--red)}
+.passos h3{font-size:28px;margin-bottom:8px}
 
 /* quem somos */
-.quem{padding:clamp(56px,9vw,120px) var(--margem);background:var(--cherry);color:var(--beige);display:grid;gap:32px;position:relative;overflow:clip}
-.quem__estrela{width:clamp(120px,22vw,220px);aspect-ratio:1;fill:var(--pink);opacity:.95;animation:girar 22s linear infinite}
-.quem h2{color:#fff}
-.quem h2 em{color:var(--pink)}
-.quem__cargo{margin:14px 0 18px;padding-left:14px;border-left:4px solid var(--gold);font-weight:700;color:var(--gold)}
-.quem p:not(.quem__cargo){max-width:44ch;font-size:1.125rem;opacity:.92}
+.sobre{text-align:center;padding:clamp(80px,10vw,140px) var(--pad);background:radial-gradient(55% 48% at 100% 50%,rgba(216,151,60,.4),rgba(216,151,60,0)),radial-gradient(55% 48% at 0 50%,rgba(253,155,183,.62),rgba(253,155,183,0)),#fff}
+.sobre > .star{font-size:80px;color:var(--gold);margin:0 auto 26px;animation:girar 10s linear infinite}
+.sobre p{max-width:46ch;margin:28px auto 0;font-size:22px}
+.sobre .assin{font:italic 500 22px var(--serif);color:var(--red);margin-top:20px}
 
-/* contato final */
-.contato{padding:clamp(80px,14vw,150px) var(--margem);text-align:center;border-top:1px solid var(--linha)}
-.contato h2{max-width:16ch;margin:0 auto}
-.contato p{margin:18px 0 32px;color:var(--cinza)}
+/* final */
+.final{background:var(--red);color:var(--beige);margin:0 16px 16px;border-radius:44px;text-align:center;padding:clamp(80px,10vw,140px) var(--pad)}
+.final h2{max-width:15ch;margin:0 auto}
+.final h2 em{color:var(--pink)}
+.final p{margin:22px 0 36px;font-size:19px}
+.final .btn{background:var(--beige);color:var(--cherry)}
+.final .btn:hover{background:#fff}
 
 /* rodapé */
-.rodape{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 24px;padding:28px var(--margem) calc(28px + env(safe-area-inset-bottom));border-top:1px solid var(--linha);font-size:.875rem;color:var(--cinza)}
-.rodape a{display:inline-flex;align-items:center;gap:6px;text-decoration:none}
-.rodape a:hover{color:var(--red)}
+footer{padding:70px var(--pad) 40px;display:grid;gap:30px}
+.rod__marca{font:700 clamp(80px,17vw,260px)/.8 var(--serif);letter-spacing:-.05em;display:flex;align-items:flex-start;gap:.06em;font-variation-settings:"opsz" 18}
+.rod__marca .star{font-size:.28em;color:var(--red);margin-top:.12em;animation:girar 14s linear infinite}
+.rod__linha{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:15px;border-top:1px solid rgba(100,13,20,.15);padding-top:24px}
+.rod__linha nav{display:flex;gap:24px}
+.rod__linha a{display:inline-flex;align-items:center;gap:6px}
+.rod__linha a:hover{color:var(--red)}
 
-/* player */
-.player{width:100%;max-width:100%;height:100dvh;max-height:100%;border:0;background:#140204;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
-.player[open]{display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr);place-items:center}
-.player::backdrop{background:#140204}
-.player video{width:100%;height:100%;object-fit:contain}
-.player__fechar{position:absolute;z-index:2;top:calc(12px + env(safe-area-inset-top));right:12px;width:46px;height:46px;border:0;border-radius:50%;background:#fff;color:var(--cherry);font-size:1.125rem;cursor:pointer}
-html:has(.player[open]){overflow:hidden}
+.js [data-surge]{opacity:0;translate:0 44px;transition:opacity .8s ease,translate .9s var(--suave);transition-delay:calc(var(--i,0)*90ms)}
+.js [data-surge].surgiu{opacity:1;translate:0}
 
-.js [data-surge]{opacity:0;transform:translateY(26px);transition:opacity .7s var(--suave),transform .9s var(--suave)}
-.js [data-surge].surgiu{opacity:1;transform:none}
-
-@media (max-width:559px){.aba{padding:0 14px;font-size:.875rem}.abas{gap:6px}}
-@media (min-width:560px){.acoes{flex-direction:row;justify-content:center;max-width:none}.procura__botoes{flex-direction:row;justify-content:center}.procura__botoes .botao{width:auto}}
-@media (min-width:900px){
-  .topo nav{display:flex}
-  .abertura{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px}
-  .abertura__texto{order:-1;text-align:left}
-  .abertura h1{margin-top:0;font-size:clamp(3rem,6.2vw,6.6rem)}
-  .abertura p{margin-inline:0}
-  .acoes{justify-content:flex-start;margin:0}
-  .palco{height:min(66vh,580px)}
-  #estrela{width:min(100%,min(66vh,560px))}
-  .rolo{display:flex;flex-wrap:wrap;justify-content:center;gap:32px;margin:0;padding:0;overflow:visible}
-  .rolo .cartao{width:min(340px,calc(33.333% - 21.333px))}
-  .rolo--largo{display:grid;grid-template-columns:repeat(2,minmax(0,560px));justify-content:center}
-  .rolo--largo .cartao{width:auto}
-  .rolo--largo .cartao:first-child{grid-column:1/-1;justify-self:center;width:min(100%,1152px)}
-  .rolo--largo .cartao__tela{border-radius:22px}
-  .passos{grid-template-columns:repeat(4,1fr);gap:32px}
-  .passos li{padding:74px 0 0}
-  .passos li::before{top:0}
-  .passos li:not(:last-child)::after{left:60px;right:-20px;top:22px;bottom:auto;width:auto;height:2px}
-  .quem{grid-template-columns:auto minmax(0,560px);justify-content:center;align-items:center;gap:80px}
+@media (max-width:900px){
+  :root{--hh:68px}
+  header nav a:not(.btn){display:none}
+  .grade--h{grid-template-columns:1fr}
+  .grade--v{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(var(--pad)*-1);padding:0 var(--pad) 8px;scroll-padding:0 var(--pad)}
+  .grade--v::-webkit-scrollbar{display:none}
+  .grade--v .cartao{flex:0 0 min(74vw,320px);scroll-snap-align:start}
+  .procura{grid-template-columns:1fr}
+  .passos{grid-template-columns:1fr}
+  .como,.final{margin-inline:8px;border-radius:32px}
+}
+@media (max-width:560px){
+  .abas{gap:24px}
+  .aba{font-size:15px}
+  .passos li{padding:26px 22px;gap:16px}
+  .passos .num{font-size:58px}
+  .hero p.sub{font-size:18px}
+  .hero .acoes .btn{flex:1 1 100%}
+  .rolar{display:none}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  *,::before,::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
-  .js [data-surge]{opacity:1;transform:none}
+  *,::before,::after{animation:none!important;transition:none!important}
+  .js [data-surge]{opacity:1;translate:0}
 }
 </style>
 </head>
 <body>
-
 <header class="topo">
-  <a class="marca" href="#inicio" aria-label="IMEAR, início">imear<span class="marca__estrela" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg></span></a>
-  <nav aria-label="Seções">
+  <a class="logo" href="#inicio" aria-label="IMEAR, início">imear <svg class="star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg></a>
+  <nav aria-label="Principal">
     <a href="#portfolio">Portfólio</a>
     <a href="#como">Como pedir</a>
     <a href="#sobre">Quem somos</a>
+    <a class="btn wa" data-msg="Oi, vim pelo site da IMEAR e gostaria de solicitar um orçamento." href="#"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
   </nav>
-  <a class="botao botao--p wa" data-msg="Oi, vim pelo site da IMEAR e gostaria de solicitar um orçamento." href="#"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
 </header>
 
 <main id="inicio">
-  <section class="abertura">
-    <div class="palco" id="palco">
-      <canvas id="estrela" tabindex="0" role="img" aria-label="Estrela 3D da IMEAR. Arraste ou use as setas para girar."></canvas>
-      <p class="palco__dica" aria-hidden="true">arraste para girar</p>
+  <section class="hero" id="palco">
+    <span class="selo-topo"><svg class="star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg>IMEAR Studio<svg class="star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg></span>
+    <canvas id="spin" tabindex="0" role="img" aria-label="Estrela 3D da IMEAR. Arraste ou use as setas para girar."></canvas>
+    <p class="dica" aria-hidden="true">gire a estrela</p>
+    <h1><span>Sua marca</span><span><em>em movimento</em></span></h1>
+    <p class="sub">A IMEAR cria vídeos para você anunciar e postar nas redes.</p>
+    <div class="acoes">
+      <a class="btn" href="#portfolio">Ver os vídeos</a>
+      <a class="btn btn--clara wa" data-msg="Oi, vim pelo site da IMEAR e gostaria de solicitar um orçamento." href="#">Pedir orçamento</a>
     </div>
-    <div class="abertura__texto">
-      <h1><span>Sua marca</span> <span><em>em movimento</em></span></h1>
-      <p>A IMEAR cria vídeos para você anunciar e postar nas redes.</p>
-      <div class="acoes"><a class="botao" href="#portfolio">Ver os vídeos</a></div>
-    </div>
+    <div class="rolar" aria-hidden="true">role<i></i></div>
   </section>
 
+  <div class="faixa" aria-hidden="true"><div>
+    <span>Anúncios premium <svg class="star" viewBox="0 0 100 100"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg> Animação de marca <svg class="star" viewBox="0 0 100 100"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg> Reels de divulgação <svg class="star" viewBox="0 0 100 100"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg> Ideas into visuals <svg class="star" viewBox="0 0 100 100"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg></span>
+    <span>Anúncios premium <svg class="star" viewBox="0 0 100 100"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg> Animação de marca <svg class="star" viewBox="0 0 100 100"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg> Reels de divulgação <svg class="star" viewBox="0 0 100 100"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg> Ideas into visuals <svg class="star" viewBox="0 0 100 100"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg></span>
+  </div></div>
+
   <section class="portfolio" id="portfolio">
-    <header class="portfolio__cabeca" data-surge>
-      <h2>Portfólio</h2>
-      <p>Os vídeos rodam sozinhos. Toque para pausar ou continuar.</p>
-    </header>
+    <div class="port__cabeca" data-surge>
+      <h2>Portfólio<sup>(09)</sup></h2>
+      <p>Os vídeos rodam sozinhos. Toque em um deles para pausar ou continuar.</p>
+    </div>
 
     <div class="abas" role="tablist" aria-label="Tipos de vídeo">
-      <button type="button" role="tab" class="aba" id="aba-anuncios" aria-controls="painel-anuncios" aria-selected="true">Anúncios premium</button>
-      <button type="button" role="tab" class="aba" id="aba-marca" aria-controls="painel-marca" aria-selected="false" tabindex="-1">Animação de marca</button>
-      <button type="button" role="tab" class="aba" id="aba-reels" aria-controls="painel-reels" aria-selected="false" tabindex="-1">Reels de divulgação</button>
+      <button type="button" role="tab" class="aba" id="aba-anuncios" aria-controls="painel-anuncios" aria-selected="true"><b>01</b>Anúncios premium</button>
+      <button type="button" role="tab" class="aba" id="aba-marca" aria-controls="painel-marca" aria-selected="false" tabindex="-1"><b>02</b>Animação de marca</button>
+      <button type="button" role="tab" class="aba" id="aba-reels" aria-controls="painel-reels" aria-selected="false" tabindex="-1"><b>03</b>Reels de divulgação</button>
     </div>
 
     <div class="painel" role="tabpanel" id="painel-anuncios" aria-labelledby="aba-anuncios">
-      <header class="painel__cabeca">
-        <h3 class="painel__titulo">Comercial com cara de grande marca, para o seu negócio</h3>
-        <p>Vídeos na horizontal, com ritmo de propaganda e trilha no tempo certo. Para anunciar no tráfego pago, no YouTube ou no site.</p>
-      </header>
-      <ul class="rolo rolo--largo" data-videos="anuncios"></ul>
+      <div class="painel__intro"><h3>Comerciais com cara de grande marca.</h3><p>Na horizontal, com ritmo de propaganda e trilha no tempo certo. Para anunciar no tráfego pago, no YouTube ou no site.</p></div>
+      <ul class="grade grade--h" data-videos="anuncios"></ul>
     </div>
     <div class="painel" role="tabpanel" id="painel-marca" aria-labelledby="aba-marca" hidden>
-      <header class="painel__cabeca">
-        <h3 class="painel__titulo">Animação de marca</h3>
-        <p>Cenas animadas com a identidade do seu negócio, na vertical, para apresentar quem você é.</p>
-      </header>
-      <ul class="rolo" data-videos="marca"></ul>
+      <div class="painel__intro"><h3>A identidade do seu negócio, animada.</h3><p>Cenas na vertical, com detalhes e movimento, para apresentar quem você é.</p></div>
+      <ul class="grade grade--v" data-videos="marca"></ul>
     </div>
     <div class="painel" role="tabpanel" id="painel-reels" aria-labelledby="aba-reels" hidden>
-      <header class="painel__cabeca">
-        <h3 class="painel__titulo">Reels de divulgação</h3>
-        <p>Vídeos curtos e diretos no formato de Reels e Stories, para divulgar uma oferta.</p>
-      </header>
-      <ul class="rolo" data-videos="reels"></ul>
+      <div class="painel__intro"><h3>Curtos, diretos e prontos para postar.</h3><p>No formato de Reels e Stories, para divulgar uma oferta.</p></div>
+      <ul class="grade grade--v" data-videos="reels"></ul>
     </div>
 
-    <p class="aviso-conceito">Projetos conceito são criações autorais da IMEAR para portfólio, sem vínculo com as marcas mostradas.</p>
+    <p class="aviso">Projetos conceito são criações autorais da IMEAR para portfólio, sem vínculo com as marcas mostradas.</p>
 
     <div class="procura" data-surge>
-      <svg class="procura__estrela" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg>
-      <h3>Não encontrou o que procura?</h3>
-      <p>Entre em contato e conte a sua ideia. A gente cria do jeito do seu negócio.</p>
+      <div>
+        <h2>Não encontrou o que <em>procura?</em></h2>
+        <p>Entre em contato e conte a sua ideia. A gente cria do jeito do seu negócio.</p>
+      </div>
       <div class="procura__botoes">
-        <a class="botao wa" data-msg="Oi, vim pelo site da IMEAR. Não encontrei o que procuro no portfólio e queria conversar sobre uma ideia." href="#"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
-        <a class="botao botao--linha" href="https://www.instagram.com/imear.studio/" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg>@imear.studio</a>
+        <a class="btn wa" data-msg="Oi, vim pelo site da IMEAR. Não encontrei o que procuro no portfólio e queria conversar sobre uma ideia." href="#"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+        <a class="btn btn--clara" href="https://www.instagram.com/imear.studio/" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg>@imear.studio</a>
       </div>
     </div>
   </section>
 
-  <section class="bloco" id="como">
-    <header class="bloco__cabeca" data-surge><h2>Como pedir o seu</h2></header>
+  <section class="como" id="como">
+    <h2 data-surge>Como <em>pedir</em></h2>
     <ol class="passos">
-      <li data-surge><h3>Chame no WhatsApp</h3><p>Conte o que você quer divulgar.</p></li>
-      <li data-surge><h3>Envie o material</h3><p>Logo, fotos, cores e referências da sua marca.</p></li>
-      <li data-surge><h3>Combine o roteiro</h3><p>Definimos juntos a mensagem, o formato e o estilo.</p></li>
-      <li data-surge><h3>Receba o vídeo</h3><p>Revisamos os detalhes e entregamos pronto para publicar.</p></li>
+      <li data-surge style="--i:0"><span class="num">1</span><div><h3>Chame no WhatsApp</h3><p>Conte o que você quer divulgar.</p></div></li>
+      <li data-surge style="--i:1"><span class="num">2</span><div><h3>Envie o material</h3><p>Logo, fotos, cores e referências da sua marca.</p></div></li>
+      <li data-surge style="--i:2"><span class="num">3</span><div><h3>Combine o roteiro</h3><p>Definimos juntos a mensagem, o formato e o estilo.</p></div></li>
+      <li data-surge style="--i:3"><span class="num">4</span><div><h3>Receba o vídeo</h3><p>Revisamos os detalhes e entregamos pronto para publicar.</p></div></li>
     </ol>
   </section>
 
-  <section class="quem" id="sobre">
-    <svg class="quem__estrela" viewBox="0 0 100 100" aria-hidden="true" data-surge><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg>
-    <div data-surge>
-      <h2>Prazer, somos a <em>IMEAR</em></h2>
-      <p class="quem__cargo">Ideas into visuals.</p>
-      <p>Um estúdio criativo que nasceu do desejo de ajudar marcas e empreendedores a apresentar melhor seus produtos e serviços.</p>
-    </div>
+  <section class="sobre" id="sobre">
+    <svg class="star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg>
+    <h2 data-surge>Prazer, somos a IMEAR</h2>
+    <p data-surge>Um estúdio criativo que nasceu do desejo de ajudar marcas e empreendedores a apresentar melhor seus produtos e serviços.</p>
+    <p class="assin" data-surge>Ideas into visuals.</p>
   </section>
 
-  <section class="contato" id="contato">
-    <h2 data-surge>Quer um vídeo assim para o seu negócio?</h2>
+  <section class="final" id="contato">
+    <h2 data-surge>Quer um vídeo assim para o <em>seu negócio?</em></h2>
     <p data-surge>Mande uma mensagem contando o que você precisa.</p>
-    <a class="botao wa" data-surge data-msg="Oi, vi o portfólio da IMEAR e quero um vídeo assim para o meu negócio." href="#"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+    <a class="btn wa" data-surge data-msg="Oi, vi o portfólio da IMEAR e quero um vídeo assim para o meu negócio." href="#"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
   </section>
 </main>
 
-<footer class="rodape">
-  <span>© 2026 IMEAR Studio</span>
-  <a href="https://www.instagram.com/imear.studio/" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg>@imear.studio</a>
-  <a href="#inicio">Voltar ao topo</a>
+<footer>
+  <div class="rod__marca" aria-hidden="true">imear<svg class="star" viewBox="0 0 100 100"><path d="M50 0C55 31 69 45 100 50C69 55 55 69 50 100C45 69 31 55 0 50C31 45 45 31 50 0Z"/></svg></div>
+  <div class="rod__linha">
+    <span>© 2026 IMEAR Studio</span>
+    <nav>
+      <a class="wa" data-msg="Oi, vim pelo site da IMEAR." href="#"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+      <a href="https://www.instagram.com/imear.studio/" target="_blank" rel="noopener"><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-ig"/></svg>@imear.studio</a>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </nav>
+  </div>
 </footer>
-
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></symbol>
@@ -303,6 +308,8 @@ html:has(.player[open]){overflow:hidden}
 <script>
 const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(!calmo)document.documentElement.classList.add('js');
+
+{const hd=document.querySelector('header.topo'),f=()=>hd.classList.toggle('solid',scrollY>10);addEventListener('scroll',f,{passive:true});f()}
 
 /* WhatsApp */
 const WA='5551994926002';
@@ -325,13 +332,13 @@ const VIDEOS={
 };
 for(const [grupo,lista] of Object.entries(VIDEOS)){
   const ul=document.querySelector(`[data-videos="${grupo}"]`);
-  ul.innerHTML=lista.map(v=>`<li class="cartao">
+  ul.innerHTML=lista.map((v,i)=>`<li class="cartao" data-surge style="--i:${i}">
     <button type="button" class="cartao__tela" aria-label="Pausar ou continuar ${v.nome}">
       <video src="videos/${v.id}.mp4" poster="videos/${v.id}.jpg" muted loop playsinline preload="metadata" tabindex="-1" aria-hidden="true"></video>
       <span class="cartao__play" aria-hidden="true"></span>
       <span class="cartao__tempo" aria-hidden="true">${v.t}</span>
     </button>
-    <h3>${v.nome}</h3><p>${v.tipo}</p><span class="selo">${v.selo}</span></li>`).join('');
+    <div class="legenda"><span class="num">0${i+1}</span><div><h3>${v.nome}</h3><p>${v.tipo}</p><span class="tag">${v.selo}</span></div></div></li>`).join('');
 }
 const telas=[...document.querySelectorAll('.cartao__tela')];
 const visivel=new Set();
@@ -351,7 +358,7 @@ function abrir(aba,foco){
   abas.forEach(a=>{const on=a===aba;a.setAttribute('aria-selected',on);a.tabIndex=on?0:-1;document.getElementById(a.getAttribute('aria-controls')).hidden=!on});
   stopPrevias();if(foco)aba.focus({preventScroll:true});
   const barra=aba.parentElement,i=abas.indexOf(aba),alvo=abas[Math.min(i+1,abas.length-1)];
-  const dir=alvo.offsetLeft+alvo.offsetWidth-barra.clientWidth+24,esq=aba.offsetLeft-24;
+  const pd=parseFloat(getComputedStyle(barra).paddingLeft)||20,dir=alvo.offsetLeft+alvo.offsetWidth-barra.clientWidth+pd,esq=aba.offsetLeft-pd;
   barra.scrollTo({left:i===0?0:Math.max(Math.min(dir,esq),0),behavior:'smooth'});
 }
 abas.forEach((a,i)=>{a.addEventListener('click',()=>abrir(a));a.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();abrir(abas[(i+d+abas.length)%abas.length],true)}})});
@@ -361,7 +368,7 @@ if(!calmo&&'IntersectionObserver'in window){const io=new IntersectionObserver(es
 else document.querySelectorAll('[data-surge]').forEach(x=>x.classList.add('surgiu'));
 
 /* estrela 3D (a mesma do site original) */
-{const c=document.getElementById('estrela'),g=c.getContext('2d'),palco=document.getElementById('palco');
+{const c=document.getElementById('spin'),g=c.getContext('2d'),palco=document.getElementById('palco');
 const curves=[[[50,0],[55,31],[69,45],[100,50]],[[100,50],[69,55],[55,69],[50,100]],[[50,100],[45,69],[31,55],[0,50]],[[0,50],[31,45],[45,31],[50,0]]],pts=[];
 for(const [a,b,d,e] of curves)for(let i=0;i<24;i++){const t=i/24,u=1-t;pts.push([0,1].map(k=>u*u*u*a[k]+3*u*u*t*b[k]+3*u*t*t*d[k]+t*t*t*e[k]-50))}
 let ax=-.14,ay=-.5,v=0,last=null,S=0;
@@ -384,7 +391,6 @@ c.addEventListener('pointermove',e=>{if(!last||e.pointerId!==last[2])return;v=(e
 ['pointerup','pointercancel','lostpointercapture'].forEach(t=>c.addEventListener(t,()=>last=null));
 c.addEventListener('keydown',e=>{const k={ArrowLeft:[0,-.25],ArrowRight:[0,.25],ArrowUp:[.15,0],ArrowDown:[-.15,0]}[e.key];if(!k)return;e.preventDefault();ax+=k[0];ay+=k[1];draw();palco.classList.add('tocado')});
 new ResizeObserver(size).observe(c);
-setTimeout(()=>palco.classList.add('pronto'),50);
 if(!calmo)(function loop(){if(!last){ay+=.007+v;v*=.93;ax+=(-.14-ax)*.03;draw()}requestAnimationFrame(loop)})();}
 </script>
 </body>
